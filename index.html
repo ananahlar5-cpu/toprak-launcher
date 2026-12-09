@@ -1,1 +1,67 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toprak Launcher</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #10264c, #070b16 65%);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.container { padding: 30px; max-width: 700px; }
+.logo {
+    font-size: 65px;
+    font-weight: 900;
+    color: #58a6ff;
+    text-shadow: 0 0 35px #147bff;
+}
+.subtitle { color: #a9b9d2; font-size: 18px; margin: 18px 0 35px; }
+.card {
+    background: #111c30;
+    border: 1px solid #244875;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 0 45px #071d3b;
+}
+h2 { margin-top: 0; }
+p { color: #a9b9d2; line-height: 1.6; }
+.download {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 17px 45px;
+    background: linear-gradient(135deg,#1685ff,#0752c9);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    box-shadow: 0 0 25px #086bdb66;
+}
+.download:hover { transform: scale(1.05); }
+footer { margin-top: 35px; color: #647894; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="logo">TOPRAK</div>
+    <div class="subtitle">LAUNCHER · Minecraft Mod Manager</div>
+    <div class="card">
+        <h2>Minecraft modlarını kolayca yönet!</h2>
+        <p>Modlarını, shaderlarını ve resource packlerini tek uygulamadan keşfet ve indir.</p>
+        <a class="download" href="#" onclick="alert('İndirme bağlantısı yakında eklenecek!'); return false;">⬇ İNDİR</a>
+    </div>
+    <footer>© 2026 Toprak Launcher · Resmi Web Sitesi</footer>
+</div>
+</body>
+</html>
+
